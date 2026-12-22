@@ -110,8 +110,20 @@ p{margin:0 0 1.05rem}
 
 /* archive */
 .archive{background:var(--paper-2);border-block:1px solid var(--rule)}
-.archive .wrap{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;align-items:center;justify-content:space-between}
-.archive p{margin:.3rem 0 0;color:#2c241c}
+.archive .wrap{display:block}
+.arch-intro{margin:.7rem 0 0;color:#3a3026;max-width:38rem}
+.arch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.6rem,4vw,2.6rem);margin-top:clamp(1.5rem,3vw,2.2rem)}
+.plate-card{margin:0;background:var(--paper);border:1px solid var(--rule);padding:clamp(.55rem,1.5vw,.85rem);display:flex;flex-direction:column}
+.plate-card > a{display:block}
+.plate-card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border:1px solid var(--rule);background:#fdfcf9}
+.plate-card figcaption{padding:.95rem .1rem 0}
+.plate-card .cap{font-family:var(--serif);font-size:1.03rem;line-height:1.65;margin:0 0 .6rem;color:var(--ink)}
+.plate-card .meta{font-size:.78rem;line-height:1.65;color:var(--muted);margin:0 0 .2rem}
+.plate-card .meta b{font-weight:500;color:var(--accent)}
+.plate-card .meta a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.plate-card .meta a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+.arch-note{margin:clamp(1.6rem,3vw,2.2rem) 0 0;font-size:.86rem;color:var(--muted)}
+.arch-note a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
 .btn{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;border:1px solid var(--ink);padding:.7rem 1.25rem;font-size:.88rem;font-weight:500;transition:background .18s ease,color .18s ease;white-space:nowrap}
 .btn:hover{background:var(--ink);color:var(--paper)}
 .btn .arw{font-family:var(--latin);transform:scaleX(-1)}
@@ -134,8 +146,7 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
   .cover-figure{order:-1;max-width:19rem;margin-inline:auto;justify-self:center}
   .nav{font-size:.76rem;gap:.85rem;max-width:64vw}
   .topbar .wrap{min-height:3rem}
-  .archive .wrap{display:block}
-  .archive .btn{margin-top:1.2rem}
+  .arch-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
@@ -267,12 +278,53 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
 
 <section class="archive" id="archive">
   <div class="wrap">
-    <div>
-      <p class="label" style="margin-bottom:.3rem">Archive</p>
-      <h2 style="font-size:clamp(1.3rem,3.4vw,1.6rem)">الأرشيف</h2>
-      <p>أربع صور تاريخية موثّقة، كل واحدة بمصدرها ورخصتها.</p>
+    <div class="sec-head">
+      <p class="label">Archive</p>
+      <h2>الأرشيف</h2>
+      <p class="arch-intro">أربع صور تاريخية من الكتاب، كل واحدة بمصدرها ورخصتها.</p>
     </div>
-    <a class="btn" href="https://drive.google.com/drive/folders/199ILJXSZAmm9wCzhK9i-nFB1zGVMaLSY" target="_blank" rel="noopener">فتح الأرشيف <span class="arw" aria-hidden="true">→</span></a>
+
+    <div class="arch-grid">
+
+      <figure class="plate-card">
+        <a href="archive/01.jpg" target="_blank" rel="noopener"><img src="archive/01.jpg" alt="لوحة «الجسر المكسور»: جسر متهدّم يعمل على ترميمه عمال، ومسافر يعبر في قارب، ودمى صغيرة إلى يسار الصورة" width="1200" height="902" loading="lazy"></a>
+        <figcaption>
+          <p class="cap">«الجسر المكسور»، مشهد من مسرحية ظل عُرضت في باريس سنة 1776، طُبع في ستوكهولم 1849. من كتاب <span dir="ltr">Gamla Stockholm</span> (1882).</p>
+          <p class="meta"><b>المصدر:</b> Lundin &amp; Strindberg، <span dir="ltr">Gamla Stockholm</span>، الشكل 22 — <a href="https://commons.wikimedia.org/wiki/File:Gamla_Stockholm_1882_s34_Fig22.jpg" target="_blank" rel="noopener">ويكيميديا كومنز</a></p>
+          <p class="meta"><b>الرخصة:</b> ملكية عامة</p>
+        </figcaption>
+      </figure>
+
+      <figure class="plate-card">
+        <a href="archive/02.jpg" target="_blank" rel="noopener"><img src="archive/02.jpg" alt="مجموعة دمى ظل جلدية ملوّنة من مسرح Thol kuthu التاميلي في جنوب الهند" width="1200" height="900" loading="lazy"></a>
+        <figcaption>
+          <p class="cap">دمى ظل جلدية من مسرح <span dir="ltr">Thol kuthu</span> التاميلي، جنوب الهند.</p>
+          <p class="meta"><b>المصدر:</b> ويكيميديا كومنز، <span dir="ltr">File:Papets.jpg</span>، تصوير <span dir="ltr">Karthickbala</span>، 2009 — <a href="https://commons.wikimedia.org/wiki/File:Papets.jpg" target="_blank" rel="noopener">الصفحة الأصلية</a></p>
+          <p class="meta"><b>الرخصة:</b> <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>، بذكر اسم المصوّر</p>
+        </figcaption>
+      </figure>
+
+      <figure class="plate-card">
+        <a href="archive/03.jpg" target="_blank" rel="noopener"><img src="archive/03.jpg" alt="عرض Thol kuthu على خشبة، مع لاعبين ودمى ظل" width="1200" height="900" loading="lazy"></a>
+        <figcaption>
+          <p class="cap">عرض <span dir="ltr">Thol kuthu</span> (مسرح ظل جلدي تاميلي) في جنوب الهند.</p>
+          <p class="meta"><b>المصدر:</b> ويكيميديا كومنز، <span dir="ltr">File:Performing Thol kuthu.jpg</span>، تصوير <span dir="ltr">Karthickbala</span>، 2009 — <a href="https://commons.wikimedia.org/wiki/File:Performing_Thol_kuthu.jpg" target="_blank" rel="noopener">الصفحة الأصلية</a></p>
+          <p class="meta"><b>الرخصة:</b> <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>، بذكر اسم المصوّر</p>
+        </figcaption>
+      </figure>
+
+      <figure class="plate-card">
+        <a href="archive/04.jpg" target="_blank" rel="noopener"><img src="archive/04.jpg" alt="دمية ظل جاوية لشخصية بيما، جلد بصفائح ملوّنة" width="784" height="1200" loading="lazy"></a>
+        <figcaption>
+          <p class="cap">دمية «بيما» من مسرح الظل الجاوي (<span dir="ltr">wayang kulit</span>)، جاوة، نحو عقد 1910.</p>
+          <p class="meta"><b>المصدر:</b> مجموعة <span dir="ltr">East-West Center</span>، عبر ويكيميديا كومنز — <a href="https://commons.wikimedia.org/wiki/File:Bima_from_Java,_Indonesia,_cotton,_1910s,_East-West_Center.JPG" target="_blank" rel="noopener">الصفحة الأصلية</a></p>
+          <p class="meta"><b>الرخصة:</b> <span dir="ltr">CC0 1.0</span> (إسقاط إلى الملكية العامة)</p>
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <p class="arch-note">الملفات بالدقة الكاملة في مجلد الأرشيف على درايف: <a href="https://drive.google.com/drive/folders/199ILJXSZAmm9wCzhK9i-nFB1zGVMaLSY" target="_blank" rel="noopener">فتح المجلد</a></p>
   </div>
 </section>
 
