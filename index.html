@@ -152,6 +152,20 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
   html{scroll-behavior:smooth}
 }
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---------- theatre · films · television · workshops · events ---------- */
+.nav{flex-wrap:wrap}
+.works{list-style:none;margin:1.1rem 0 0;padding:0;max-width:42rem}
+.works li{border-bottom:1px solid var(--rule);padding:.66rem 0;font-size:.97rem;line-height:1.65;color:#2c241c}
+.works li:last-child{border-bottom:0}
+.works .yr{color:var(--muted);font-size:.85rem;margin-inline-start:.45rem;white-space:nowrap}
+.works .note{display:block;color:var(--muted);font-size:.87rem;line-height:1.6;margin-top:.2rem}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.6rem,4vw,3rem);align-items:start}
+.split .works{margin-top:0}
+.film-figure{margin:0;background:var(--paper);border:1px solid var(--rule);padding:clamp(.55rem,1.5vw,.85rem)}
+.film-figure img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
+.film-figure figcaption{font-family:var(--serif);font-size:.95rem;line-height:1.65;color:var(--muted);margin-top:.65rem}
+@media (max-width:820px){.split{grid-template-columns:1fr}.film-figure{max-width:24rem}}
 </style>
 </head>
 <body>
@@ -164,6 +178,11 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
       <a href="#about">عن المؤلف</a>
       <a href="#plates">اللوحات</a>
       <a href="#workshop">الورشة</a>
+      <a href="#theatre">المسرح</a>
+      <a href="#films">الأفلام</a>
+      <a href="#tv">التلفزيون</a>
+      <a href="#puppetry">ورشات مسرح العرائس</a>
+      <a href="#events">تنظيم الفعاليات</a>
       <a href="#archive">الأرشيف</a>
       <a href="#contact">التواصل</a>
     </nav>
@@ -276,6 +295,111 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
   </div>
 </section>
 
+<section class="theatre" id="theatre">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">The Stage</p>
+      <h2>المسرح</h2>
+    </div>
+    <div class="prose">
+      <p class="lead">المسرح الجهوي بسوق أهراس، ٢٠٠٨–٢٠٢٥ — مدير إبداعي وممثل: إخراج وإنتاج وتمثيل عروض للكبار والأطفال، وتصميم الديكور والإكسسوار والسينوغرافيا، وإدارة الفرق الإبداعية وتنسيق التمارين.</p>
+      <ul class="works">
+        <li>«الذين يصعدون نازلين»<span class="yr">٢٠١٣</span><span class="note">جائزة أفضل عرض شامل، المهرجان الوطني للمسرح الهزلي، المدية ٢٠١٤</span></li>
+        <li>«الكلمة الأخيرة»<span class="yr">٢٠١٣</span></li>
+        <li>«حديقة الحب»<span class="yr">٢٠١٥</span></li>
+        <li>«التحولات»<span class="yr">٢٠١٥</span></li>
+        <li>«اللاز»<span class="yr">٢٠١٥</span></li>
+        <li>«الساحر والمصباح»<span class="yr">٢٠١٦</span></li>
+        <li>«الإمبراطور»<span class="yr">٢٠١٦</span></li>
+        <li>«العظماء لا يموتون»<span class="yr">٢٠٢٤</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="films" id="films">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Films</p>
+      <h2>الأفلام</h2>
+    </div>
+    <div class="split">
+      <div>
+        <ul class="works">
+          <li>«رجل ومسرحان» <span dir="ltr">(Un homme, deux théâtres…)</span><span class="yr">٢٠١٨</span><span class="note">إخراج رباح سليماني وعيسى جوامة <span dir="ltr">(Rabah Slimani &amp; Aissa Djouamaa)</span>، إنتاج الموجة الجديدة، الجزائر — دور رئيسي. جائزة أفضل أداء تمثيلي رجالي، <span dir="ltr">Rencontres du Film Court</span>، مدغشقر ٢٠١٧. عُرض في <span dir="ltr">Cinemana 2018</span> و<span dir="ltr">Gabès Cinéma Fen 2016</span> و<span dir="ltr">Warsaw 2017</span> و<span dir="ltr">IFFE Izmir 2016</span>.</span></li>
+          <li>«النافورة»<span class="yr">٢٠٢٣</span><span class="note">إخراج سلمى بكار، <span dir="ltr">Linea Prod</span>، تونس</span></li>
+          <li>«صديقي»<span class="yr">٢٠٢٤</span><span class="note">إخراج محمد الزران، بدعم الصندوق الفرنكوفوني للسينما، تونس</span></li>
+          <li>«سبعة الغول»<span class="yr">٢٠٢٥</span><span class="note">إخراج المختار العجيمي، <span dir="ltr">Giustina Films</span> بدعم وزارة الشؤون الثقافية والمركز الوطني للسينما والصورة، تونس</span></li>
+        </ul>
+      </div>
+      <figure class="film-figure">
+        <a href="films/un-homme-deux-theatres.jpg" target="_blank" rel="noopener"><img src="films/un-homme-deux-theatres.jpg" alt="ملصق فيلم «Un homme, deux théâtres…»: عنوان الفيلم، وأسماء رباح سليماني وعيسى جوامة، وأكاليل مهرجانات، وسطر جائزة أفضل أداء تمثيلي رجالي في مدغشقر ٢٠١٧" width="572" height="800" loading="lazy"></a>
+        <figcaption>ملصق «<span dir="ltr">Un homme, deux théâtres…</span>» (رجل ومسرحان). جائزة أفضل أداء تمثيلي رجالي، <span dir="ltr">Rencontres du Film Court</span> — مدغشقر ٢٠١٧.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="tv" id="tv">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Television</p>
+      <h2>التلفزيون</h2>
+    </div>
+    <div class="prose">
+      <ul class="works">
+        <li>«الجبل الأحمر»<span class="yr">٢٠٢٣</span><span class="note">إخراج ربيع التكالي، التلفزة التونسية، رمضان ٢٠٢٣ — تمثيل، واختيار وإدارة أكثر من ٦٠٠ كومبارس</span></li>
+        <li>كتابة سيناريوهات وحوارات لأفلام قصيرة وبرامج تلفزيونية، وإعداد إعلانات ومحتوى إعلامي</li>
+        <li>الإشراف على الدوبلاج والتعليق الصوتي في مشاريع سينمائية مشتركة</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="puppetry" id="puppetry">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Puppetry Workshops</p>
+      <h2>ورشات مسرح العرائس</h2>
+    </div>
+    <div class="split">
+      <div>
+        <ul class="works">
+          <li>«فن العرائس في المدارس»<span class="yr">٢٠١٩–٢٠٢٠</span><span class="note">جمعية الإبداع المسرحي مع «تفنين»، وبتمويل من الاتحاد الأوروبي، منوبة، تونس</span></li>
+          <li>«مسرحة الدرس»<span class="yr">٢٠٢٣–٢٠٢٥</span><span class="note">الاتحاد التونسي للتضامن الاجتماعي، تونس</span></li>
+          <li>تدريب مديري رياض الأطفال على مسرح العرائس<span class="yr">٢٠٢٢–٢٠٢٤</span><span class="note">مركز المهارات للتدريب والتنمية، مرسى</span></li>
+          <li>دورة تكوينية في السرد المسرحي وصناعة العرائس الورقية<span class="yr">٢٠٢٤</span><span class="note">جمعية فرحة الطفل بنابل، ٢٤–٢٥ فيفري ٢٠٢٤</span></li>
+          <li>ورشات في المعهد الفرنسي بتونس، ودار المسرحي بباردو، ومدرسة طيبة الخاصة، ومركز <span dir="ltr">ABC</span> للتدريب والتنمية</li>
+        </ul>
+      </div>
+      <figure class="film-figure">
+        <a href="workshops/sard-masrahi-nabeul-2024.jpg" target="_blank" rel="noopener"><img src="workshops/sard-masrahi-nabeul-2024.jpg" alt="ملصق دورة تكوينية حول السرد المسرحي من الشخصية إلى التشخيص، من الورق وإلى الورق، جمعية فرحة الطفل بنابل، ٢٤ و٢٥ فيفري ٢٠٢٤، مع تدريب على صناعة العرائس الورقية بإشراف طارق عتروس" width="566" height="800" loading="lazy"></a>
+        <figcaption>دورة «السرد المسرحي: من الشخصية إلى التشخيص، من الورق وإلى الورق» — جمعية فرحة الطفل بنابل، ٢٤–٢٥ فيفري ٢٠٢٤، مع تدريب على صناعة العرائس الورقية.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="events" id="events">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Events</p>
+      <h2>تنظيم الفعاليات</h2>
+    </div>
+    <div class="prose">
+      <ul class="works">
+        <li>مؤسس مهرجان «رمدارت» (رمضان وفن)<span class="yr">٢٠٢٣</span><span class="note">تونس</span></li>
+        <li>مؤسس مهرجان «طبرقة تتنفس فنًا»<span class="yr">٢٠٢٣</span><span class="note">تونس</span></li>
+        <li>تنسيق المهرجان الوطني للمهرجين الشباب<span class="yr">٢٠٢١ · ٢٠٢٢ · ٢٠٢٥</span><span class="note">ديوان مؤسسات الشباب بسوق أهراس</span></li>
+        <li>تنسيق عروض فنية مع شركة حنيكال<span class="yr">٢٠٢٥</span><span class="note">فندق سيبوس، عنابة</span></li>
+        <li>احتفالات الجالية الجزائرية بتونس مع القنصلية الجزائرية بالقاف<span class="yr">٢٠١٧–٢٠١٨</span></li>
+        <li>التنسيق والإدارة الفنية لمسرح حديقة الوطن<span class="yr">٢٠٢٦</span><span class="note">الرياض — فعاليات العيد والصيف واليوم الوطني</span></li>
+        <li>منسّق فعاليات معتمد (٣٣٣٢٠٢)<span class="yr">٢٠٢٦</span><span class="note">وزارة الموارد البشرية والتنمية الاجتماعية</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="archive" id="archive">
   <div class="wrap">
     <div class="sec-head">
@@ -377,3 +501,4 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
 </script>
 </body>
 </html>
+
