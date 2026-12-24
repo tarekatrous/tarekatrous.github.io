@@ -154,7 +154,7 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
 /* ---------- theatre · films · television · workshops · events ---------- */
-.nav{flex-wrap:wrap}
+@media (min-width:821px){.nav{flex-wrap:wrap}}
 .works{list-style:none;margin:1.1rem 0 0;padding:0;max-width:42rem}
 .works li{border-bottom:1px solid var(--rule);padding:.66rem 0;font-size:.97rem;line-height:1.65;color:#2c241c}
 .works li:last-child{border-bottom:0}
@@ -173,16 +173,15 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
 <div class="topbar">
   <div class="wrap">
     <a class="brand" href="#top">طارق عتروس</a>
-    <nav class="nav">
+        <nav class="nav">
       <a href="#book">الكتاب</a>
       <a href="#about">عن المؤلف</a>
-      <a href="#plates">اللوحات</a>
-      <a href="#workshop">الورشة</a>
       <a href="#theatre">المسرح</a>
-      <a href="#films">الأفلام</a>
+      <a href="#cinema">السينما</a>
       <a href="#tv">التلفزيون</a>
       <a href="#puppetry">ورشات مسرح العرائس</a>
       <a href="#events">تنظيم الفعاليات</a>
+      <a href="#plates">اللوحات</a>
       <a href="#archive">الأرشيف</a>
       <a href="#contact">التواصل</a>
     </nav>
@@ -261,40 +260,6 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
   </div>
 </section>
 
-<hr class="hair">
-
-<section id="plates">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="label">The Plates</p>
-      <h2>لوحات من الكتاب</h2>
-      <p style="margin:.7rem 0 0;color:#3a3026;max-width:38rem">خمس لوحات تقنية ترسم ما لا تصفه الصورة.</p>
-    </div>
-    <div class="plates">
-      <div class="plate"><span class="n">01</span><p class="c">عناصر المسرح الثلاثة والمقاسات بينها</p></div>
-      <div class="plate"><span class="n">02</span><p class="c">الشاشة وإطارها، وتفصيل الزاوية</p></div>
-      <div class="plate"><span class="n">03</span><p class="c">الضوء ومخروطه</p></div>
-      <div class="plate"><span class="n">04</span><p class="c">العروسة المفصلية مفكوكة، ولكل قطعة ثقباها</p></div>
-      <div class="plate"><span class="n">05</span><p class="c">العروسة الملوّنة وظلّها الرمادي</p></div>
-    </div>
-  </div>
-</section>
-
-<hr class="hair">
-
-<section class="workshop" id="workshop">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="label">The Workshop</p>
-      <h2>الورشة</h2>
-    </div>
-    <div class="prose">
-      <p class="lead">ورشة مسرح العرائس: البناء والتحريك، للكبار والصغار. من الكرتون الأسود والعيدان الخيزران إلى عرائس ملوّنة شفافة على الشاشة.</p>
-      <p class="credit">طارق عتروس — مسرح العرائس: البناء والتحريك، كبار وصغار</p>
-    </div>
-  </div>
-</section>
-
 <section class="theatre" id="theatre">
   <div class="wrap">
     <div class="sec-head">
@@ -317,11 +282,11 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
   </div>
 </section>
 
-<section class="films" id="films">
+<section class="cinema" id="cinema">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">Films</p>
-      <h2>الأفلام</h2>
+      <p class="label">Cinema</p>
+      <h2>السينما</h2>
     </div>
     <div class="split">
       <div>
@@ -396,6 +361,41 @@ footer .cr{font-family:var(--latin);letter-spacing:.1em}
         <li>التنسيق والإدارة الفنية لمسرح حديقة الوطن<span class="yr">٢٠٢٦</span><span class="note">الرياض — فعاليات العيد والصيف واليوم الوطني</span></li>
         <li>منسّق فعاليات معتمد (٣٣٣٢٠٢)<span class="yr">٢٠٢٦</span><span class="note">وزارة الموارد البشرية والتنمية الاجتماعية</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+
+<hr class="hair">
+
+<section id="plates">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">The Plates</p>
+      <h2>لوحات من الكتاب</h2>
+      <p style="margin:.7rem 0 0;color:#3a3026;max-width:38rem">خمس لوحات تقنية ترسم ما لا تصفه الصورة.</p>
+    </div>
+    <div class="plates">
+      <div class="plate"><span class="n">01</span><p class="c">عناصر المسرح الثلاثة والمقاسات بينها</p></div>
+      <div class="plate"><span class="n">02</span><p class="c">الشاشة وإطارها، وتفصيل الزاوية</p></div>
+      <div class="plate"><span class="n">03</span><p class="c">الضوء ومخروطه</p></div>
+      <div class="plate"><span class="n">04</span><p class="c">العروسة المفصلية مفكوكة، ولكل قطعة ثقباها</p></div>
+      <div class="plate"><span class="n">05</span><p class="c">العروسة الملوّنة وظلّها الرمادي</p></div>
+    </div>
+  </div>
+</section>
+
+<hr class="hair">
+
+<section class="workshop" id="workshop">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">The Workshop</p>
+      <h2>الورشة</h2>
+    </div>
+    <div class="prose">
+      <p class="lead">ورشة مسرح العرائس: البناء والتحريك، للكبار والصغار. من الكرتون الأسود والعيدان الخيزران إلى عرائس ملوّنة شفافة على الشاشة.</p>
+      <p class="credit">طارق عتروس — مسرح العرائس: البناء والتحريك، كبار وصغار</p>
     </div>
   </div>
 </section>
